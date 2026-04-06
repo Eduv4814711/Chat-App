@@ -1,0 +1,22 @@
+{
+  "name": "friends-chat-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "build": "prisma generate && prisma migrate deploy",
+    "start": "node src/server.js",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "postinstall": "prisma generate"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "@prisma/client": "^6.5.0",
+    "fastify": "^5.2.1",
+    "prisma": "^6.5.0",
+    "socket.io": "^4.8.1"
+  }
+}

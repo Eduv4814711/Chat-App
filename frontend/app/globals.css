@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f2f2f7;
+  --bubble-me: #007aff;
+  --bubble-them: #e9e9eb;
+  --text: #1c1c1e;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+}

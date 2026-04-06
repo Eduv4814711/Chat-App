@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Env / local
+.env
+.env.local
+.env*.local
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Debug / logs
+npm-debug.log*
+*.log
+
+# Prisma local DB (if using SQLite)
+*.db
+*.db-journal
